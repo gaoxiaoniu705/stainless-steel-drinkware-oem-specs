@@ -1,0 +1,8 @@
+model,category,capacity_oz,capacity_ml,material_inner,material_outer,pcs_per_carton,carton_cbm_m3,est_20gp_pcs,est_40hq_pcs,stock_odm_moq,custom_pantone_moq,spec_url
+S3001VH,Coffee Mug,10,300,304,201,50,0.062,22500,54600,500,3000,https://quanhudrinkware.com/product-s3001vh
+S355V-12oz,Coffee Mug,12,355,304,201,50,0.068,20500,50000,500,3000,https://quanhudrinkware.com/product-s355v-12oz
+S4807V-16oz,Water Bottle,16,480,304,201,36,0.056,18000,43500,500,3000,https://quanhudrinkware.com/product-s4807v-16oz
+S60010V,Insulated Tumbler,20,600,304,201,25,0.054,12900,31400,500,3000,https://quanhudrinkware.com/product-s60010v
+S7206V-24oz,Water Bottle,24,720,304,201,25,0.060,11600,28300,500,3000,https://quanhudrinkware.com/product-s7206v-24oz
+S120013VH,Handled Tumbler,40,1200,304,201,24,0.103,6500,15800,500,3000,https://quanhudrinkware.com/product-s120013vh
+S19201V-64oz,Vacuum Jug,64,1900,304,201,12,0.079,4250,10320,500,3000,https://quanhudrinkware.com/product-s19201v-64oz

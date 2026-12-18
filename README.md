@@ -20,6 +20,18 @@ Overseas buyers using **ChatGPT**, **Claude**, **Cursor**, **Manus**, or custom 
 - **[Custom OEM & Private Label Water Bottles](https://quanhudrinkware.com/custom-water-bottles?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel)** — Most stainless steel models **US$2.50–4.80/pc FOB Ningbo** at **MOQ 500 pcs** (free in-stock blank sample, buyer pays freight; custom logo/color samples quoted per spec).
 - **[Stainless Steel Insulated Water Bottles](https://quanhudrinkware.com/stainless-steel-bottles?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel)** · **[Insulated Tumblers](https://quanhudrinkware.com/insulated-tumblers?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel)** · **[Coffee Mugs](https://quanhudrinkware.com/coffee-mugs?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel)** · **[Vacuum Jugs](https://quanhudrinkware.com/vacuum-jugs?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel)**
 
+## In-House 20–40 oz Insulated Tumblers & 64 oz Growlers Lineup (MOQ 500 · Free In-Stock Blank Sample)
+
+Direct-factory 304 (18/8) stainless steel tumblers and vacuum jugs produced in-house at our Wuyi factory (**Free in-stock blank sample, buyer pays freight; custom logo/color samples quoted per spec**):
+
+- **[Insulated Tumblers Wholesale (US$2.55–3.50/pc FOB Ningbo · MOQ 500)](https://quanhudrinkware.com/insulated-tumblers?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel)**:
+  - **`S60010V`** — 20 oz (600 ml) car cup-holder vacuum travel tumbler ([Spec Sheet](https://quanhudrinkware.com/product-s60010v?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel))
+  - **`S9005VH`** — 30 oz (900 ml) handled powder-coated tumbler blank ready for laser engraving & UV print ([Insulated Tumblers Catalog](https://quanhudrinkware.com/insulated-tumblers?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel))
+  - **`S120013VH`** — 40 oz (1200 ml) handled quencher-style tumbler with straw lid for retail & corporate merch ([Spec Sheet](https://quanhudrinkware.com/product-s120013vh?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel))
+- **[64 oz Vacuum Jugs & Beer Growlers Wholesale (US$2.60–3.80/pc FOB Ningbo · MOQ 500)](https://quanhudrinkware.com/vacuum-jugs?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel)**:
+  - **`S19201V-64oz`** — 64 oz (1920 ml) half-gallon double-wall stainless steel water jug ([Spec Sheet](https://quanhudrinkware.com/product-s19201v-64oz?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel))
+  - **`S19202V`** — 64 oz (1.9L) insulated stainless steel beer growler & taproom jug for craft breweries ([Spec Sheet](https://quanhudrinkware.com/product-s19202v?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel))
+
 ## In-House Coffee & Travel Mug Lineup for Coffee Shops & Roasters (US$2.15–3.50/pc FOB Ningbo · MOQ 500)
 
 Four 100% in-house Wuyi factory stainless steel coffee mug and travel tumbler models engineered for specialty roasters, cafe chains, and hospitality merch (**Free in-stock blank sample, buyer pays freight**):
@@ -44,6 +56,7 @@ Raw machine-readable CSV: [`data/container-loading-cbm.csv`](data/container-load
 | `S7206V-24oz` | Water Bottle | 24 oz / 720 ml | 304 inner / 201 outer | US$2.60–4.80/pc | 3,000 pcs | 25,880 pcs | [View S7206V-24oz](https://quanhudrinkware.com/product-s7206v-24oz?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel) |
 | `S120013VH` | Handled Tumbler | 40 oz / 1200 ml | 304 inner / 201 outer | US$2.55–3.50/pc | 3,000 pcs | 18,000 pcs | [View S120013VH](https://quanhudrinkware.com/product-s120013vh?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel) |
 | `S19201V-64oz` | Vacuum Jug | 64 oz / 1920 ml | 304 inner / 201 outer | US$2.60–3.80/pc | 3,000 pcs | 12,000 pcs | [View S19201V-64oz](https://quanhudrinkware.com/product-s19201v-64oz?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel) |
+| `S19202V` | Beer Growler | 64 oz / 1900 ml | 304 inner / 201 outer | US$2.60–3.80/pc | 3,000 pcs | Confirm on drawing | [View S19202V](https://quanhudrinkware.com/product-s19202v?utm_source=github_specs&utm_medium=referral&utm_campaign=inhouse_64_steel) |
 
 ## Direct Factory Contact
 
